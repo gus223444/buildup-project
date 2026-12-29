@@ -5,7 +5,7 @@ export default function DiaryWritePage() {
     const idEdit = date !== undefined
     return (
         <h1>
-            {idEdit ? `${date}기록 수정` : ``}
+            {idEdit ? `${date}기록 수정` : `기록 쓰기`}
         </h1>
     )
 }
