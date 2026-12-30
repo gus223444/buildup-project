@@ -23,3 +23,12 @@
 .logo__text b {
     color: var(--color-primary-deep);
 }
+
+.logo span{
+    background-image: url(/public/image/logo_color.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 213px;
+    height: 42px;
+}

@@ -3,9 +3,10 @@ import type { NavItem, Feature, Step, PreviewStat, PreviewDay, FooterLinkGroup }
 import type { Pastel } from "../types/ui";
 
 export const navItem: NavItem[] = [
+    { label: '소개', href: '#features' },
+    { label: '미리보기', href: '#faq' },
     { label: '기능', href: '#features' },
-    { label: '사용 방법', href: '#how' },
-    { label: '자주 묻는 질문', href: '#faq' }
+    { label: '사용 방법', href: '#how' }
 ]
 
 export const features: Feature[] = [
